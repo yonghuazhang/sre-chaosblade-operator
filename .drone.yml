@@ -1,0 +1,29 @@
+kind: pipeline
+type: docker
+name: build sre-chaosblade-operator
+
+steps:
+  - name: build
+    image: jfrog.gopayinc.com.cn/registry/sre/ubuntu/ubuntu_java8_go:v0.0.2
+    commands:
+      - make build_all
+      - docker login -u ${username} -p ${password}
+      - docker push ${repo}:${tags}
+    settings:
+      registry: jfrog.gopayinc.com.cn
+      repo: jfrog.gopayinc.com.cn/registry/sre/chaosblade/chaosblade-tool
+      tags:
+        - 1.7.4
+      username:
+        from_secret: jfrog-username
+      password:
+        from_secret: jfrog-password
+      insecure: true
+      daemon_off: true
+trigger:
+  when:
+    branch:
+      - main
+      - dev
+    event:
+      - push
