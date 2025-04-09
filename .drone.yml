@@ -8,12 +8,11 @@ steps:
     commands:
       - make build_all
       - docker login -u ${username} -p ${password} ${registry}
-      - docker push ${repo}:${tags[0]}
+      - docker push ${repo}:${tag}
     settings:
       registry: jfrog.gopayinc.com.cn
       repo: jfrog.gopayinc.com.cn/registry/sre/chaosblade/chaosblade-tool
-      tags:
-        - 1.7.4
+      tag: 1.7.4
       username:
         from_secret: jfrog-username
       password:
