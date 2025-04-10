@@ -2,7 +2,7 @@
 
 # chaosblade-operator
 operator:
-  repository: ghcr.io/chaosblade-io/chaosblade-operator
+  repository: jfrog.gopayinc.com.cn/registry/sre/chaosblade/chaosblade-operator
   version: 1.7.4
   # image.pullPolicy: must be Always|IfNotPresent|Never
   pullPolicy: IfNotPresent
@@ -11,7 +11,7 @@ operator:
   reconcileCount: 20
 
 blade:
-  repository: ghcr.io/chaosblade-io/chaosblade-tool
+  repository: jfrog.gopayinc.com.cn/registry/sre/chaosblade/chaosblade-tool
   version: 1.7.4
   pullPolicy: IfNotPresent
   downloadUrl: ""
