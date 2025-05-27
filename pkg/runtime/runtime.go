@@ -19,10 +19,10 @@ package runtime
 import (
 	"github.com/spf13/pflag"
 
-	"github.com/chaosblade-io/chaosblade-operator/pkg/runtime/chaosblade"
-	"github.com/chaosblade-io/chaosblade-operator/pkg/runtime/product/aliyun"
-	_ "github.com/chaosblade-io/chaosblade-operator/pkg/runtime/product/community"
-	"github.com/chaosblade-io/chaosblade-operator/version"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/pkg/runtime/chaosblade"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/pkg/runtime/product/aliyun"
+	_ "github.gopayinc.com.cn/SRE/sre-chaosblade-operator/pkg/runtime/product/community"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/version"
 )
 
 var flagSet *pflag.FlagSet

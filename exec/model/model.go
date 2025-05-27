@@ -17,10 +17,10 @@
 package model
 
 import (
-	"github.com/chaosblade-io/chaosblade-exec-cri/exec"
-	"github.com/chaosblade-io/chaosblade-spec-go/spec"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-exec-cri/exec"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/spec"
 
-	"github.com/chaosblade-io/chaosblade-operator/channel"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/channel"
 )
 
 // ResourceExpModelSpec contains node, pod, container

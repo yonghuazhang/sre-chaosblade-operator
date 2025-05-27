@@ -20,15 +20,15 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/chaosblade-io/chaosblade-spec-go/spec"
-	"github.com/chaosblade-io/chaosblade-spec-go/util"
 	"github.com/sirupsen/logrus"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/spec"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/util"
 	"k8s.io/api/core/v1"
 	"k8s.io/apimachinery/pkg/types"
 
-	"github.com/chaosblade-io/chaosblade-operator/channel"
-	"github.com/chaosblade-io/chaosblade-operator/exec/model"
-	"github.com/chaosblade-io/chaosblade-operator/pkg/apis/chaosblade/v1alpha1"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/channel"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/exec/model"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/pkg/apis/chaosblade/v1alpha1"
 )
 
 type FailPodActionSpec struct {

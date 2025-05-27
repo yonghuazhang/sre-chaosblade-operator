@@ -9,8 +9,8 @@ import (
 
 	"github.com/sirupsen/logrus"
 
-	"github.com/chaosblade-io/chaosblade-operator/channel"
-	"github.com/chaosblade-io/chaosblade-operator/pkg/runtime/chaosblade"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/channel"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/pkg/runtime/chaosblade"
 )
 
 /*

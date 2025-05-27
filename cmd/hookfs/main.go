@@ -25,12 +25,12 @@ import (
 	"os/exec"
 	"time"
 
-	"github.com/chaosblade-io/chaosblade-spec-go/util"
 	"github.com/ethercflow/hookfs/hookfs"
 	"github.com/sirupsen/logrus"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/util"
 	"sigs.k8s.io/controller-runtime/pkg/runtime/signals"
 
-	chaosbladehook "github.com/chaosblade-io/chaosblade-operator/pkg/hookfs"
+	chaosbladehook "github.gopayinc.com.cn/SRE/sre-chaosblade-operator/pkg/hookfs"
 )
 
 var (

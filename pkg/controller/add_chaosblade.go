@@ -17,7 +17,7 @@
 package controller
 
 import (
-	"github.com/chaosblade-io/chaosblade-operator/pkg/controller/chaosblade"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/pkg/controller/chaosblade"
 )
 
 func init() {

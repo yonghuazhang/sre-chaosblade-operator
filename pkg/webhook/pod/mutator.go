@@ -29,8 +29,8 @@ import (
 	"sigs.k8s.io/controller-runtime/pkg/client"
 	"sigs.k8s.io/controller-runtime/pkg/webhook/admission"
 
-	"github.com/chaosblade-io/chaosblade-operator/pkg/runtime/chaosblade"
-	"github.com/chaosblade-io/chaosblade-operator/version"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/pkg/runtime/chaosblade"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/version"
 )
 
 var (

@@ -21,7 +21,7 @@ import (
 
 	"github.com/spf13/pflag"
 
-	"github.com/chaosblade-io/chaosblade-operator/pkg/runtime/chaosblade"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/pkg/runtime/chaosblade"
 )
 
 var (

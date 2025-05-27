@@ -34,13 +34,13 @@ import (
 	"sigs.k8s.io/controller-runtime/pkg/reconcile"
 	"sigs.k8s.io/controller-runtime/pkg/source"
 
-	"github.com/chaosblade-io/chaosblade-operator/channel"
-	"github.com/chaosblade-io/chaosblade-operator/exec"
-	"github.com/chaosblade-io/chaosblade-operator/exec/model"
-	"github.com/chaosblade-io/chaosblade-operator/pkg/apis/chaosblade/v1alpha1"
-	runtime2 "github.com/chaosblade-io/chaosblade-operator/pkg/runtime"
-	"github.com/chaosblade-io/chaosblade-operator/pkg/runtime/chaosblade"
-	"github.com/chaosblade-io/chaosblade-operator/version"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/channel"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/exec"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/exec/model"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/pkg/apis/chaosblade/v1alpha1"
+	runtime2 "github.gopayinc.com.cn/SRE/sre-chaosblade-operator/pkg/runtime"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/pkg/runtime/chaosblade"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/version"
 )
 
 const chaosbladeFinalizer = "finalizer.chaosblade.io"

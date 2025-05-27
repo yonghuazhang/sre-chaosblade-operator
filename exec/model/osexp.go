@@ -17,14 +17,14 @@
 package model
 
 import (
-	"github.com/chaosblade-io/chaosblade-exec-os/exec/cpu"
-	"github.com/chaosblade-io/chaosblade-exec-os/exec/disk"
-	"github.com/chaosblade-io/chaosblade-exec-os/exec/file"
-	"github.com/chaosblade-io/chaosblade-exec-os/exec/mem"
-	"github.com/chaosblade-io/chaosblade-exec-os/exec/network"
-	"github.com/chaosblade-io/chaosblade-exec-os/exec/process"
-	"github.com/chaosblade-io/chaosblade-exec-os/exec/script"
-	"github.com/chaosblade-io/chaosblade-spec-go/spec"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-exec-os/exec/cpu"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-exec-os/exec/disk"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-exec-os/exec/file"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-exec-os/exec/mem"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-exec-os/exec/network"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-exec-os/exec/process"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-exec-os/exec/script"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/spec"
 )
 
 type OSSubResourceModelSpec struct {

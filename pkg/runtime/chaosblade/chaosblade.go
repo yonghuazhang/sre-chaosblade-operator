@@ -19,7 +19,7 @@ package chaosblade
 import (
 	"github.com/spf13/pflag"
 
-	"github.com/chaosblade-io/chaosblade-operator/version"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/version"
 )
 
 var (

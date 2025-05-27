@@ -22,18 +22,18 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/chaosblade-io/chaosblade-spec-go/util"
 	"github.com/sirupsen/logrus"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/util"
 	v1 "k8s.io/api/core/v1"
 	"sigs.k8s.io/controller-runtime/pkg/client"
 
-	"github.com/chaosblade-io/chaosblade-spec-go/spec"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/spec"
 
-	"github.com/chaosblade-io/chaosblade-operator/channel"
-	"github.com/chaosblade-io/chaosblade-operator/exec/model"
-	"github.com/chaosblade-io/chaosblade-operator/pkg/apis/chaosblade/v1alpha1"
-	chaosfs "github.com/chaosblade-io/chaosblade-operator/pkg/hookfs"
-	webhook "github.com/chaosblade-io/chaosblade-operator/pkg/webhook/pod"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/channel"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/exec/model"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/pkg/apis/chaosblade/v1alpha1"
+	chaosfs "github.gopayinc.com.cn/SRE/sre-chaosblade-operator/pkg/hookfs"
+	webhook "github.gopayinc.com.cn/SRE/sre-chaosblade-operator/pkg/webhook/pod"
 )
 
 type PodIOActionSpec struct {

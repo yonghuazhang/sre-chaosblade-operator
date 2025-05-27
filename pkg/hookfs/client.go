@@ -9,8 +9,8 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/chaosblade-io/chaosblade-spec-go/util"
 	"github.com/sirupsen/logrus"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/util"
 )
 
 type ChaosBladeHookClient struct {

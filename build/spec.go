@@ -20,12 +20,12 @@ import (
 	"log"
 	"os"
 
-	"github.com/chaosblade-io/chaosblade-operator/exec/container"
-	"github.com/chaosblade-io/chaosblade-operator/exec/node"
-	"github.com/chaosblade-io/chaosblade-operator/exec/pod"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/exec/container"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/exec/node"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/exec/pod"
 
-	"github.com/chaosblade-io/chaosblade-spec-go/spec"
-	"github.com/chaosblade-io/chaosblade-spec-go/util"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/spec"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/util"
 )
 
 // main creates the yaml file of the experiments about kubernetes

@@ -22,14 +22,14 @@ import (
 
 	"github.com/sirupsen/logrus"
 
-	"github.com/chaosblade-io/chaosblade-spec-go/spec"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/spec"
 
-	"github.com/chaosblade-io/chaosblade-operator/channel"
-	"github.com/chaosblade-io/chaosblade-operator/exec/container"
-	"github.com/chaosblade-io/chaosblade-operator/exec/model"
-	"github.com/chaosblade-io/chaosblade-operator/exec/node"
-	"github.com/chaosblade-io/chaosblade-operator/exec/pod"
-	"github.com/chaosblade-io/chaosblade-operator/pkg/apis/chaosblade/v1alpha1"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/channel"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/exec/container"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/exec/model"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/exec/node"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/exec/pod"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/pkg/apis/chaosblade/v1alpha1"
 )
 
 // ResourceDispatchedController contains all resource controllers exclude node resource
