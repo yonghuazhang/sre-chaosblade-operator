@@ -1123,10 +1123,10 @@ github.com/yvasiyarov/newrelic_platform_go v0.0.0-20140908184405-b21fdbd4370f/go
 github.com/ziutek/mymysql v1.5.4/go.mod h1:LMSpPZ6DbqWFxNCHW77HeMg9I646SAhApZ/wKdgO/C0=
 github.gopayinc.com.cn/SRE/sre-chaosblade-exec-cri v1.7.5 h1:JVmhSZDyLPj9nPC7gzbkgWudTpudXYTh/F3cOfp1P2I=
 github.gopayinc.com.cn/SRE/sre-chaosblade-exec-cri v1.7.5/go.mod h1:VjnzSBXN1OO7Pw0SO21pQ4knCWTh1jyHDmn51/ZYbFs=
-github.gopayinc.com.cn/SRE/sre-chaosblade-exec-os v1.7.5 h1:ga0MEqE0eGfrTNpaV6onM9jvEV6MqXXnvg9Mn7bQzX8=
+github.gopayinc.com.cn/SRE/sre-chaosblade-exec-os v1.7.5 h1:D1Rfarvj0yv/t8ZifA2JEder15RrgoR+hDAmyXcuc2Y=
 github.gopayinc.com.cn/SRE/sre-chaosblade-exec-os v1.7.5/go.mod h1:KVsxMTtZXeNlkePW4Ta5DFhX01plOScG8dqMiXLr6Xg=
-github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go v1.7.5 h1:e9jFBeJcsw1nn2QGj5lTXJjNIvTWxxUTnjM51mcLP1o=
-github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go v1.7.5/go.mod h1:HNzetzJKBuqsx00vrqVa0sneFQQ89gAIxqN9CE7kV6g=
+github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go v1.7.5 h1:Aed9JyUOwdZXlvl22my48igUp5IfmMEOd6db/xBMQL0=
+github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go v1.7.5/go.mod h1:eRZAZ22DbPQLE9A0q0cMxSBynYv7OHbIwsGBGVsLfaY=
 gitlab.com/nyarla/go-crypt v0.0.0-20160106005555-d9a5dc2b789b/go.mod h1:T3BPAOm2cqquPa0MKWeNkmOM5RQsRhkrwMWonFMN7fE=
 go.elastic.co/apm v1.5.0/go.mod h1:OdB9sPtM6Vt7oz3VXt7+KR96i9li74qrxBGHTQygFvk=
 go.elastic.co/apm/module/apmhttp v1.5.0/go.mod h1:1FbmNuyD3ddauwzgVwFB0fqY6KbZt3JkV187tGCYYhY=
