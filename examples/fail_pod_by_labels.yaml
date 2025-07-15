@@ -11,7 +11,7 @@ spec:
     matchers:
     - name: labels
       value:
-      - "app=guestbook"
+      - "app=my-project"
     - name: namespace
       value:
-      - "default"
+      - "chaosblade"

@@ -11,7 +11,7 @@ spec:
     matchers:
     - name: names
       value:
-      - "node-example-01"
+      - "dev75sre-fault-injection6930"
     - name: cpu-percent
       value:
       - "80"

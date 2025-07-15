@@ -16,7 +16,7 @@ steps:
       registry: jfrog.gopayinc.com.cn
       repo: jfrog.gopayinc.com.cn/registry/sre/chaosblade/chaosblade-operator
       tags:
-        - 1.7.5
+        - 1.7.6
       dockerfile: build/image/amd/Dockerfile
       username:
         from_secret: jfrog-username

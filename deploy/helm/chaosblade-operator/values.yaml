@@ -3,7 +3,7 @@
 # chaosblade-operator
 operator:
   repository: jfrog.gopayinc.com.cn/registry/sre/chaosblade/chaosblade-operator
-  version: 1.7.4
+  version: 1.7.6
   # image.pullPolicy: must be Always|IfNotPresent|Never
   pullPolicy: IfNotPresent
   # qps of kubernetes client
@@ -12,7 +12,7 @@ operator:
 
 blade:
   repository: jfrog.gopayinc.com.cn/registry/sre/chaosblade/chaosblade-tool
-  version: 1.7.4
+  version: 1.7.6
   pullPolicy: IfNotPresent
   downloadUrl: ""
 

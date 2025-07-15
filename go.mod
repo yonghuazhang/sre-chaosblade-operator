@@ -9,9 +9,9 @@ require (
 	github.com/operator-framework/operator-sdk v0.17.0
 	github.com/sirupsen/logrus v1.8.1
 	github.com/spf13/pflag v1.0.5
-	github.gopayinc.com.cn/SRE/sre-chaosblade-exec-cri v1.7.5
-	github.gopayinc.com.cn/SRE/sre-chaosblade-exec-os v1.7.5
-	github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go v1.7.5
+	github.gopayinc.com.cn/SRE/sre-chaosblade-exec-cri v1.7.6
+	github.gopayinc.com.cn/SRE/sre-chaosblade-exec-os v1.7.6
+	github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go v1.7.6
 	k8s.io/api v0.20.6
 	k8s.io/apimachinery v0.20.6
 	k8s.io/client-go v12.0.0+incompatible
